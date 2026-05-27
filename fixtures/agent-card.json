@@ -1,0 +1,29 @@
+{
+  "agent_card_version": "0.1",
+  "deployment": {
+    "environment": "production",
+    "status": "active"
+  },
+  "safety_posture": {
+    "incident_response_uri": "https://example.com/incidents"
+  },
+  "capabilities": {
+    "primary_purpose": "Demo",
+    "tools": [
+      { "name": "search", "side_effects": "read" }
+    ],
+    "models_used": [
+      { "model": "claude-sonnet-4" }
+    ],
+    "max_context_tokens": 128000,
+    "memory_persistence": "session",
+    "autonomy_level": "supervised"
+  },
+  "agent": {
+    "version": "1.0.0",
+    "provider": "kineticgain",
+    "name": "Demo Agent",
+    "id": "demo-agent",
+    "description": "Demo card with shuffled key order to exercise canonicalization."
+  }
+}
